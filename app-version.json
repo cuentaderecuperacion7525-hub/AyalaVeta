@@ -1,13 +1,23 @@
 {
   "appName": "Veta",
-  "version": "1.8.3",
-  "build": 13,
+  "version": "1.8.4",
+  "build": 14,
   "channel": "stable",
   "releaseDate": "2026-12-25",
   "packageId": "app.veta.downloader",
   "minAndroidSdk": 24,
-  "summary": "Ajuste de memoria Gradle, permisos del SDK y registros claros para compilar Veta.apk en GitHub Actions.",
+  "summary": "Corrección del empaquetado dexing para Java 21 y actualización del compilador Android para generar Veta.apk.",
   "changelog": [
+    {
+      "version": "1.8.4",
+      "build": 14,
+      "date": "2026-12-25",
+      "title": "Corrección de empaquetado Android (Dexing) con Java 21",
+      "changes": [
+        "Se activó el análisis completo de clases durante el empaquetado Android para resolver el error DexingNoClasspathTransform en Capacitor.",
+        "Se actualizó el plugin de compilación Android y las librerías de compatibilidad Java 21 usadas por el motor nativo de descargas."
+      ]
+    },
     {
       "version": "1.8.3",
       "build": 13,

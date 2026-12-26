@@ -63,9 +63,9 @@ jobs:
           path: |
             ~/.gradle/caches
             ~/.gradle/wrapper
-          key: ${{ runner.os }}-gradle-${{ hashFiles('android/**/*.gradle*', 'android/gradle/wrapper/gradle-wrapper.properties') }}
+          key: v2-${{ runner.os }}-gradle-${{ hashFiles('android/**/*.gradle*', 'android/gradle.properties', 'android/gradle/wrapper/gradle-wrapper.properties') }}
           restore-keys: |
-            ${{ runner.os }}-gradle-
+            v2-${{ runner.os }}-gradle-
 
       - name: Install dependencies and build web bundle
         run: |
@@ -77,11 +77,11 @@ jobs:
         working-directory: android
         run: |
           chmod +x gradlew
-          if ! ./gradlew assembleDebug --no-daemon --console=plain > /tmp/gradle-build.log 2>&1; then
+          if ! ./gradlew clean assembleDebug --no-daemon --console=plain --stacktrace --no-build-cache > /tmp/gradle-build.log 2>&1; then
             echo "=== GRADLE ERROR SUMMARY ==="
-            grep -nE -C 3 "(FAILURE:|What went wrong:|Execution failed|error:|Exception|Could not resolve|Could not find)" /tmp/gradle-build.log | head -n 120 || true
-            echo "=== LAST 80 LOG LINES ==="
-            tail -n 80 /tmp/gradle-build.log || true
+            grep -nE -C 5 "(FAILURE:|What went wrong:|Execution failed|Caused by:|Error while dexing|error:|Exception|Could not resolve|Could not find)" /tmp/gradle-build.log | head -n 160 || true
+            echo "=== LAST 100 LOG LINES ==="
+            tail -n 100 /tmp/gradle-build.log || true
             exit 1
           fi
           tail -n 20 /tmp/gradle-build.log
