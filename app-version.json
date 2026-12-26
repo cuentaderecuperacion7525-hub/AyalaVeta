@@ -1,13 +1,22 @@
 {
   "appName": "Veta",
-  "version": "1.8.0",
-  "build": 10,
+  "version": "1.8.1",
+  "build": 11,
   "channel": "stable",
   "releaseDate": "2026-12-25",
   "packageId": "app.veta.downloader",
   "minAndroidSdk": 24,
-  "summary": "App nativa Android (Veta.apk) con motor integrado en el dispositivo para descargar YouTube, TikTok, X, Vimeo y SoundCloud directamente en Descargas/Veta, más compilación automática en la nube sin computadora.",
+  "summary": "Corrección en la compilación automática en la nube (GitHub Actions) para generar Veta.apk sin fallos de sdkmanager.",
   "changelog": [
+    {
+      "version": "1.8.1",
+      "build": 11,
+      "date": "2026-12-25",
+      "title": "Corrección en compilador automático de APK en GitHub",
+      "changes": [
+        "Se corrigió el paso de configuración del Android SDK en GitHub Actions para usar directamente el SDK preinstalado y aceptar licencias sin errores de sdkmanager."
+      ]
+    },
     {
       "version": "1.8.0",
       "build": 10,
