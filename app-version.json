@@ -1,13 +1,23 @@
 {
   "appName": "Veta",
-  "version": "1.8.1",
-  "build": 11,
+  "version": "1.8.2",
+  "build": 12,
   "channel": "stable",
   "releaseDate": "2026-12-25",
   "packageId": "app.veta.downloader",
   "minAndroidSdk": 24,
-  "summary": "Corrección en la compilación automática en la nube (GitHub Actions) para generar Veta.apk sin fallos de sdkmanager.",
+  "summary": "Corrección en la instalación de dependencias npm y Java 21 en el compilador automático de APK en GitHub.",
   "changelog": [
+    {
+      "version": "1.8.2",
+      "build": 12,
+      "date": "2026-12-25",
+      "title": "Corrección de dependencias Vite/esbuild y JDK 21 en GitHub Actions",
+      "changes": [
+        "Se ajustó la instalación de paquetes web en GitHub Actions (--legacy-peer-deps) para evitar conflictos entre Vite 8 y esbuild.",
+        "Se actualizó el compilador a Java 21 requerido por Capacitor 7 para generar Veta.apk sin errores."
+      ]
+    },
     {
       "version": "1.8.1",
       "build": 11,
