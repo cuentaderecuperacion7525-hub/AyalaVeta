@@ -1,13 +1,23 @@
 {
   "appName": "Veta",
-  "version": "1.8.4",
-  "build": 14,
+  "version": "1.8.5",
+  "build": 15,
   "channel": "stable",
   "releaseDate": "2026-12-25",
   "packageId": "app.veta.downloader",
   "minAndroidSdk": 24,
-  "summary": "Corrección del empaquetado dexing para Java 21 y actualización del compilador Android para generar Veta.apk.",
+  "summary": "Ícono oficial de Veta (igual al de la versión web) aplicado a la app de Android y pantalla de carga oscura.",
   "changelog": [
+    {
+      "version": "1.8.5",
+      "build": 15,
+      "date": "2026-12-25",
+      "title": "Ícono oficial de Veta en Android",
+      "changes": [
+        "Se reemplazó el ícono genérico de Android por el ícono oscuro oficial de Veta con las flechas blanca y azul de la versión web en todas las resoluciones y formatos adaptativos.",
+        "Se actualizó también la pantalla de carga inicial al estilo oscuro de Veta."
+      ]
+    },
     {
       "version": "1.8.4",
       "build": 14,
