@@ -1,0 +1,112 @@
+{
+  "appName": "Veta",
+  "version": "1.8.0",
+  "build": 10,
+  "channel": "stable",
+  "releaseDate": "2026-12-25",
+  "packageId": "app.veta.downloader",
+  "minAndroidSdk": 24,
+  "summary": "App nativa Android (Veta.apk) con motor integrado en el dispositivo para descargar YouTube, TikTok, X, Vimeo y SoundCloud directamente en Descargas/Veta, más compilación automática en la nube sin computadora.",
+  "changelog": [
+    {
+      "version": "1.8.0",
+      "build": 10,
+      "date": "2026-12-25",
+      "title": "App nativa Android (.apk) con YouTube directo y compilación en la nube",
+      "changes": [
+        "Nuevo motor nativo Android (Capacitor + extractor integrado en el teléfono) que descarga videos y audio de YouTube usando la conexión directa de tu celular, sin bloqueos de nube.",
+        "Unión automática de video HD (1080p+) y audio en el dispositivo mediante MediaMuxer y guardado directo en Descargas/Veta.",
+        "Recepción directa de enlaces desde el botón Compartir de la app de YouTube y otras aplicaciones.",
+        "Incluye compilación automática en GitHub Actions para descargar e instalar Veta.apk directamente desde el celular sin computadora."
+      ]
+    },
+    {
+      "version": "1.7.0",
+      "build": 9,
+      "date": "2026-12-25",
+      "title": "Descarga desde el celular sin computadora para YouTube y Reddit",
+      "changes": [
+        "Nuevo botón de 1 toque \"Copiar y abrir en Cobalt Web\" cuando un enlace de YouTube o Reddit pide verificación anti-bot, copiando automáticamente tu enlace al portapapeles sin necesidad de computadora ni servidor propio.",
+        "Se mantienen integradas y listas al instante sin claves: TikTok, Instagram, Facebook, X / Twitter, Vimeo, Dailymotion, SoundCloud y Bluesky."
+      ]
+    },
+    {
+      "version": "1.6.0",
+      "build": 8,
+      "date": "2026-12-25",
+      "title": "Instagram, Facebook, Vimeo, Dailymotion y SoundCloud integrados",
+      "changes": [
+        "Soporte directo sin claves para Reels/videos/fotos públicos de Instagram y videos/reels de Facebook (incluyendo fb.watch).",
+        "Soporte directo para Vimeo, Dailymotion, audio de SoundCloud y videos de Bluesky mediante conversión segura HLS (.m3u8) a MP4/MP3.",
+        "Se mantiene la opción de servidor Cobalt propio en Ajustes → Avanzado para YouTube y Reddit (bloqueados por verificación anti-bot en IPs en la nube)."
+      ]
+    },
+    {
+      "version": "1.5.0",
+      "build": 7,
+      "date": "2026-12-25",
+      "title": "Corrección definitiva de spawn ffmpeg ENOENT",
+      "changes": [
+        "Se integró el binario estático ffmpeg 7.0.2 dentro de las dependencias del proyecto para que la conversión funcione también en el servidor publicado.",
+        "La lectura de resolución y códecs ahora usa ffmpeg como respaldo automático cuando ffprobe no está instalado en el sistema.",
+        "Se añadió respaldo automático para entregar el archivo original si algún entorno carece del conversor, evitando bloqueos en la descarga."
+      ]
+    },
+    {
+      "version": "1.4.0",
+      "build": 6,
+      "date": "2026-12-25",
+      "title": "Descarga garantizada en Android y actualización con progreso",
+      "changes": [
+        "Se separó la conversión del archivo del toque final de descarga para que el navegador nunca bloquee la descarga por expiración del gesto táctil.",
+        "Nuevo botón directo de descarga con tamaño real (MB) y opción nativa Guardar / Compartir en Android cuando está disponible.",
+        "La instalación de actualizaciones ahora muestra una barra de progreso por etapas (verificando versión, limpiando caché, activando nueva build y reiniciando) y confirma la versión instalada al abrir."
+      ]
+    },
+    {
+      "version": "1.3.0",
+      "build": 5,
+      "date": "2026-12-25",
+      "title": "Descargas sin errores y botón táctil con progreso",
+      "changes": [
+        "Caché temporal en servidor con soporte HEAD y Range 206."
+      ]
+    },
+    {
+      "version": "1.2.0",
+      "build": 4,
+      "date": "2026-12-25",
+      "title": "Todas las opciones ahora son 100% reales",
+      "changes": [
+        "Se integró ffmpeg en el servidor para aplicar de verdad cada ajuste que eliges."
+      ]
+    },
+    {
+      "version": "1.1.1",
+      "build": 3,
+      "date": "2026-12-25",
+      "title": "Estabilidad y corrección de error WebSocket",
+      "changes": [
+        "Se desactivó el socket de recarga en caliente innecesario en el servidor de vista previa."
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "build": 2,
+      "date": "2026-12-25",
+      "title": "Descarga directa integrada (sin claves)",
+      "changes": [
+        "Motor de extracción integrado listo para usar sin configurar API ni claves."
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "build": 1,
+      "date": "2026-12-25",
+      "title": "Lanzamiento inicial móvil",
+      "changes": [
+        "Interfaz táctil optimizada para una mano, PWA instalable, Web Share Target e historial local."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Veta",
+  "description": "Aplicación móvil y Android instalable para descargar video y audio de forma limpia con soporte para API compatible con Cobalt, historial local y gestor de actualizaciones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
