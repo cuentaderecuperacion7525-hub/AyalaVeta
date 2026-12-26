@@ -1,13 +1,23 @@
 {
   "appName": "Veta",
-  "version": "1.8.2",
-  "build": 12,
+  "version": "1.8.3",
+  "build": 13,
   "channel": "stable",
   "releaseDate": "2026-12-25",
   "packageId": "app.veta.downloader",
   "minAndroidSdk": 24,
-  "summary": "Corrección en la instalación de dependencias npm y Java 21 en el compilador automático de APK en GitHub.",
+  "summary": "Ajuste de memoria Gradle, permisos del SDK y registros claros para compilar Veta.apk en GitHub Actions.",
   "changelog": [
+    {
+      "version": "1.8.3",
+      "build": 13,
+      "date": "2026-12-25",
+      "title": "Ajuste de memoria Gradle y permisos del Android SDK",
+      "changes": [
+        "Se aumentó la memoria asignada a Gradle (-Xmx3072m) y se aseguraron permisos de escritura en la carpeta del Android SDK.",
+        "Se añadieron dependencias explícitas de AndroidX y registro compacto para diagnosticar cualquier detalle en pocos renglones."
+      ]
+    },
     {
       "version": "1.8.2",
       "build": 12,

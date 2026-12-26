@@ -13,8 +13,8 @@ export const DEFAULT_SETTINGS: DownloadSettings = {
   autoInspect: true,
 };
 
-export const CURRENT_BUNDLE_VERSION = '1.8.2';
-export const CURRENT_BUNDLE_BUILD = 12;
+export const CURRENT_BUNDLE_VERSION = '1.8.3';
+export const CURRENT_BUNDLE_BUILD = 13;
 
 export const SUPPORTED_SERVICES = [
   'YouTube',
